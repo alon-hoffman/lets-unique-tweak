@@ -20,19 +20,27 @@ Two rules shaped it:
         definition.json              check + resolve        tweak.set {id,value}         undo / revert / stale checks
 ```
 
-## Try it
+## Quick start
 
-Needs [lets](https://github.com/offensiveadhd/lets) ≥ 0.7 and Node ≥ 20.
+You need Claude Code, Node 20+, git, and [lets](https://github.com/offensiveadhd/lets#readme) installed (follow its README, then restart Claude Code).
+
+**1. Install Tweak**, once, inside Claude Code:
 
 ```
-/lets store tweak        # inspect, then confirm the install
+/lets store tweak
+```
+
+**2. Use it.** Open the project you want to tweak, then say what to tweak:
+
+```
 /lets tweak player movement
 ```
 
-Claude opens the window, reads the code your scope names, and fills the inspector. Open the folder you are working in first:
-that is the project Tweak edits.
+A window opens with sliders, toggles and color pickers. Moving one edits the value in your source file. Commit first: changes go to the working tree, not to Git.
 
-Without the store (for development), point lets at a checkout:
+### Without the store (for development)
+
+Point lets at a checkout:
 
 ```bash
 git clone https://github.com/offensiveadhd/lets && git clone <this repo>
